@@ -1,0 +1,19 @@
+
+--- Report: 2026-04-27 22:13:19 ---
+CPU Usage: 25.0%
+RAM Usage: 74.8%
+Disk Usage: 71.2%
+
+--- System Report: 2026-04-27 22:14:52 ---
+CPU Usage: 38.0%
+RAM Usage: 12.05GB / 15.94GB (75.6%)
+Disk Usage (C:): 278.23GB / 390.62GB (71.2%)
+----------------------------------------
+[22:18:00] CPU: 39.8% | RAM: 74.1% | Disk: 71.2%
+[22:18:06] CPU: 28.1% | RAM: 73.7% | Disk: 71.2%
+[22:18:12] CPU: 26.0% | RAM: 73.6% | Disk: 71.2%
+[22:18:18] CPU: 100.0% | RAM: 76.3% | Disk: 71.2%
+[22:18:24] CPU: 100.0% | RAM: 76.9% | Disk: 71.2%
+[22:18:30] CPU: 100.0% | RAM: 78.8% | Disk: 71.2%
+[22:18:36] CPU: 100.0% | RAM: 80.2% | Disk: 71.2% --> [WARNING: HIGH RAM USAGE!]
+[22:18:42] CPU: 100.0% | RAM: 81.0% | Disk: 71.2% --> [WARNING: HIGH RAM USAGE!]
